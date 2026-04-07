@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://github.com/rafin57/heart-disease-predictor/tree/main">🔗 GitHub</a> •
-  <a href="https://heart-disease-predictor-kz3o7elh7r3bpm9ltohbqy.streamlit.app/">🌐 Live Demo</a>
+  <a href="https://heart-disease-predictor1-kxtapxwhv5ndn6h7kcv25w.streamlit.app/">🌐 Live Demo</a>
 </p>
 
 <hr>
