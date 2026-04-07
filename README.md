@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rafin57/heart-disease-predictor/tree/main">🔗 GitHub</a> •
+  <a href="https://github.com/rafin57/Heart-disease-predictor.1/tree/main">🔗 GitHub</a> •
   <a href="https://heart-disease-predictor1-kxtapxwhv5ndn6h7kcv25w.streamlit.app/">🌐 Live Demo</a>
 </p>
 
@@ -78,7 +78,7 @@ Built with an end-to-end pipeline from <b>data preprocessing → model training 
 <h2>⚙️ Installation</h2>
 
 <pre>
-git clone https://github.com/rafin57/heart-disease-predictor/tree/main
+git clone https://github.com/rafin57/Heart-disease-predictor.1/tree/main
 cd heart-disease-predictor
 pip install -r requirements.txt
 streamlit run app.py
