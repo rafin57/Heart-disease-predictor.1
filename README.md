@@ -61,15 +61,16 @@ Built with an end-to-end pipeline from <b>data preprocessing → model training 
 <div align="center">
 
 <h3>🔹 User Input Interface</h3>
-<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 10 PM" src="https://github.com/user-attachments/assets/f0fbda64-db13-4e63-9241-f428647950d4" />
+<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 10 PM" src="https://github.com/user-attachments/assets/389bc9f2-58ee-4dd6-8d71-5161aebc1db6" />
 
 
 <h3>🔹 Model Accuracy Comparison</h3>
-<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 16 PM" src="https://github.com/user-attachments/assets/c42484d6-13da-4801-a549-80c77149a878" />
+<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 19 PM" src="https://github.com/user-attachments/assets/71307769-f71d-4882-8d53-555b3c78780e" />
 
 
 <h3>🔹 Bulk Prediction</h3>
-<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 19 PM" src="https://github.com/user-attachments/assets/286a1310-8db7-4164-8fff-56c719a2807e" />
+<img width="1440" height="900" alt="Screenshot 2026-04-03 at 11 23 16 PM" src="https://github.com/user-attachments/assets/d9358f7b-850a-4521-9058-71b9b3f17aec" />
+
 
 </div>
 
